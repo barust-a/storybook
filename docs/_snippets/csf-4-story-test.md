@@ -1,6 +1,6 @@
 ```ts filename="Button.stories.js|ts" renderer="common" language="ts"
 // ...from above
-import { expect } from '@storybook/test';
+import { expect } from 'storybook/test';
 
 export const PrimaryDisabled = Primary.extend({ args: { disabled: true } });
 

@@ -1,5 +1,5 @@
 ```js
-import { addons } from '@storybook/manager-api';
+import { addons } from 'storybook/manager-api';
 import { CheckIcon } from '@storybook/icons';
 
 addons.register('my-organisation/my-addon', (api) => {
