@@ -114,6 +114,14 @@ For example, in Next.js, this would be your `pages/profile.js` component.
 
 <CodeSnippets path="mock-context-container-provider.md" />
 
+#### Using the real containers as the default value
+
+Wrapping every page in a provider becomes repetitive as you apply this pattern to more components. Instead, you can pass the real container components as the context's default value. `useContext` returns the default value when no provider is above the component, so your application renders the real containers without a provider, while your stories keep providing their mocks:
+
+<CodeSnippets path="mock-context-create-default.md" />
+
+With this approach, your stories import the container modules, even though they don't render them. If importing a container runs code that fails in Storybook, such as creating an API client at the top level of the module, provide the containers to your application as shown in the previous section instead.
+
 #### Mocking global containers in Storybook
 
 If you’ve set up `GlobalContainerContext`, you’ll need to set up a decorator within Storybook’s `preview.js` to provide context to all stories.
