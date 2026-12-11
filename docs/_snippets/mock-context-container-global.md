@@ -136,7 +136,7 @@ export default preview;
 import * as React from 'react';
 
 // Replace your-framework with the framework you are using, e.g. react-vite, nextjs, nextjs-vite, etc.
-import type { Meta, StoryObj } from '@storybook/your-framework';
+import type { Preview } from '@storybook/your-framework';
 
 import { normal as NavigationNormal } from '../components/Navigation.stories';
 import GlobalContainerContext from '../components/lib/GlobalContainerContext';
